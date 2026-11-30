@@ -24,6 +24,8 @@ const files = [
   "assets/property-comparison-worksheet.txt",
   "indexnow-key.txt",
   "assets/home-buying-checklist-preview.jpg",
+  "assets/villa-verde-living-room.jpg",
+  "assets/villa-verde-kitchen.jpg",
 ];
 const hash = (bytes) => crypto.createHash("sha256").update(bytes).digest("hex");
 const results = [];

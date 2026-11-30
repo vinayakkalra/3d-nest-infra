@@ -186,3 +186,16 @@ The buyer checklist has its own 1200 by 630 social-preview image at
 not a photograph or an available property. Only sharing metadata was changed;
 the visible guide's editorial review date is unchanged. Sharing platforms may
 cache an older preview until they refresh the URL.
+
+### Villa Verde property feature
+
+`villa-verde-mohali.html` is a dated, owner-authorized sale/rental feature of the
+same apartment, with two original unit photographs, separate costs and direct
+user-reviewed WhatsApp drafts. Its quoted terms were confirmed 30 November 2026.
+Reconfirm availability before arranging visits and update the page/sitemap when
+the business supplies a material change. Do not infer parking type or zero total
+transaction costs. The standalone page uses the existing opt-in Analytics module;
+its contact clicks are measured only when consent permits.
+
+The homepage, service-area hub, sitemap and discovery summaries link to the feature.
+The buyer service page was not changed, preserving its existing crawl comparison.
