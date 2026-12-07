@@ -26,6 +26,8 @@ const files = [
   "assets/home-buying-checklist-preview.jpg",
   "assets/villa-verde-living-room.jpg",
   "assets/villa-verde-kitchen.jpg",
+  "assets/marbella-grand-room.jpg",
+  "assets/marbella-grand-kitchen.jpg",
 ];
 const hash = (bytes) => crypto.createHash("sha256").update(bytes).digest("hex");
 const results = [];

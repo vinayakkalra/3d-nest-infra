@@ -213,3 +213,21 @@ are unchanged. Only the three changed resource URLs receive new sitemap dates.
 The December 7 search sample is the pre-change measurement. Discoverability,
 indexing, AI citations and received enquiries are distinct outcomes; these
 content/link updates do not guarantee ranking or AI inclusion.
+
+## Marbella Grand purchase feature · 7 December 2026
+
+The user approved the new website feature and two unchanged original same-unit
+photographs. `marbella-grand-mohali.html` shows the latest corrected floor 15 of
+21, 4 BHK plus servant room/store, five bathrooms, semi furnishing and 3,600 sq ft
+SUPER area. Asking resale price is ₹4.10 crore, supplied with availability on
+5 December; the floor was corrected on 6 December. Carpet area, parking allocation
+and sale brokerage remain unconfirmed and are not invented. Availability and
+the complete quotation must be reconfirmed before visits. No rental terms or
+facts from the separate Marbella unit are transferred. Current stock is not a
+completed-sale case study or a company-wide budget threshold.
+
+The buyer service page links two dated genuine property features, and the new
+URL appears in the sitemap and factual discovery summaries. The standalone
+page uses the existing opt-in Analytics module and user-reviewed WhatsApp
+draft. Public audit coverage includes both new original JPEG assets. This
+release creates no new portal ad, social post, spend or enquiry transmission.
