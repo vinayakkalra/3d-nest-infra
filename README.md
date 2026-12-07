@@ -199,3 +199,17 @@ its contact clicks are measured only when consent permits.
 
 The homepage, service-area hub, sitemap and discovery summaries link to the feature.
 The buyer service page was not changed, preserving its existing crawl comparison.
+
+## Buyer resource follow-through · 7 December 2026
+
+The home-buying page now names Mohali and Chandigarh consistently and provides
+five practical ready-to-move apartment comparison checks. The buyer page,
+checklist and comparison worksheet link to the approved Villa Verde feature as
+a dated real-unit example. They retain the 30 November source date and ask
+visitors to reconfirm terms; no property availability or minimum buyer budget
+is inferred. Existing worksheet privacy, download, print and enquiry behaviour
+are unchanged. Only the three changed resource URLs receive new sitemap dates.
+
+The December 7 search sample is the pre-change measurement. Discoverability,
+indexing, AI citations and received enquiries are distinct outcomes; these
+content/link updates do not guarantee ranking or AI inclusion.
